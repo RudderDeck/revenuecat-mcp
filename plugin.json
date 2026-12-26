@@ -1,0 +1,18 @@
+{
+  "name": "revenuecat",
+  "displayName": "RevenueCat",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server and Antigravity plugin for the RevenueCat v2 REST API: multi-account Keychain profiles, projects, MRR/revenue overview metrics, charts, apps, offerings, packages, and customer lookups.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "RudderDeck",
+    "url": "https://rudderdeck.com"
+  },
+  "homepage": "https://rudderdeck.com/mcp/revenuecat",
+  "repository": "https://github.com/RudderDeck/revenuecat-mcp",
+  "suggestedPrompts": [
+    "List my configured RevenueCat accounts and projects",
+    "Show MRR, active subscriptions, trials, and 28-day revenue overview for my project",
+    "Inspect active paywall offerings and packages and check chart trends over the last 90 days"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "revenuecat-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server and Antigravity plugin for the RevenueCat v2 REST API: projects, MRR, active subscriptions, trials, charts, apps, offerings, packages, and customer lookups.",
+  "type": "module",
+  "bin": {
+    "revenuecat-mcp": "./server/index.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "revenuecat",
+    "subscriptions",
+    "mrr",
+    "arr",
+    "ios",
+    "android",
+    "antigravity",
+    "claude",
+    "cursor"
+  ],
+  "author": {
+    "name": "RudderDeck",
+    "url": "https://rudderdeck.com"
+  },
+  "homepage": "https://rudderdeck.com/mcp/revenuecat",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RudderDeck/revenuecat-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/RudderDeck/revenuecat-mcp/issues"
+  },
+  "license": "MIT"
+}

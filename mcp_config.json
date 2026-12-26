@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "api": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/server/index.mjs"
+      ],
+      "env": {
+        "REVENUECAT_SECRET_KEY": "${REVENUECAT_SECRET_KEY}"
+      },
+      "variables": [
+        {
+          "name": "REVENUECAT_SECRET_KEY",
+          "title": "RevenueCat v2 Secret API Key",
+          "description": "RevenueCat v2 secret API key (starts with sk_). On macOS, you can also store multiple named profiles in Keychain under service rudderdeck.revenuecat."
+        }
+      ]
+    }
+  }
+}
