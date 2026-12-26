@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.rudderdeck/revenuecat-mcp",
+  "title": "RevenueCat MCP Server",
+  "description": "RevenueCat v2 API MCP server: MRR, subscriptions, trials, charts, offerings, and Keychain profiles.",
+  "websiteUrl": "https://rudderdeck.com/mcp/revenuecat",
+  "repository": {
+    "url": "https://github.com/RudderDeck/revenuecat-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/RudderDeck/revenuecat-mcp/releases/download/v1.0.0/revenuecat-mcp.mcpb",
+      "fileSha256": "720b755a1c69f05d699f0adf9608d844d018ec597f70c074e2da7dda63dd3b0c",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "REVENUECAT_SECRET_KEY",
+          "description": "RevenueCat v2 secret API key (starts with sk_).",
+          "isSecret": true,
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}
